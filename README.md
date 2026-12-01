@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <a href="https://notate-portofolio.vercel.app/" target="_blank" rel="noopener noreferrer">🌐 View Live Website Preview</a>
+</p>
+
+<p align="center">
   <a href="#overview">Overview</a> •
   <a href="#features">Features</a> •
   <a href="#technology">Technology</a> •
@@ -23,6 +27,8 @@
 ## Overview
 
 This repository contains a desktop-oriented portfolio experience built around a recreation of the *Persona 3 Reload* pause-menu aesthetic. It presents projects, technical skills, profile information, and contact details through animated menu screens and interactive panels.
+
+**Live preview:** [notate-portofolio.vercel.app](https://notate-portofolio.vercel.app/)
 
 The interface is implemented as a static front-end website. It does not require a Node.js package installation or a backend service to preview.
 
