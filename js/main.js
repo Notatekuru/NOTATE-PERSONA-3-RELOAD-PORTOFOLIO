@@ -155,6 +155,12 @@ const slinkData = [
     title: "CREATIX AGENCY",
     subtitle: "High-Performance Modern Web Platform",
     url: "../web-app/index.html"
+  },
+  {
+    numeral: "VI",
+    title: "CLISTABENDY3 PROFILE",
+    subtitle: "Personal GitHub Profile & Developer Tech Stack",
+    url: "https://github.com/clistabendy3-lgtm/Clistabendy3-igtm"
   }
 ];
 
